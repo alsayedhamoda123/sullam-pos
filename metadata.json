@@ -1,0 +1,6 @@
+{
+  "name": "سُلّم",
+  "description": "تطبيق كاشير وحسابات ومخزون عربي يعمل بدون إنترنت بالكامل لأصحاب المحلات الصغيرة والمتوسطة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">سُلّم</string>
+    <string name="app_tagline">حساباتك واضحة، ومكسبك طالع</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_items">الأصناف</string>
+    <string name="nav_pos">بيع</string>
+    <string name="nav_people">الأشخاص</string>
+    <string name="nav_reports">التقارير</string>
+</resources>
